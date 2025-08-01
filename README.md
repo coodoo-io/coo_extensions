@@ -46,6 +46,7 @@ void main() {
 -  `isAfterOrEqual`: Checks if the current DateTime is after or equal to the given DateTime
 - `isBeforeOrEqual`:  Checks if the current DateTime is before or equal to the given DateTime
 - `isBetween`:  Checks if the current DateTime is between the given dates
+- `calendarWeek`: calculates the calendar week number of the current DateTime object.
 
 Example:
 
